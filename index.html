@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teays Valley Presbyterian Church</title>
+<meta name="description" content="Teays Valley Presbyterian Church in Scott Depot, West Virginia. Sunday worship, church news and recorded services.">
+<!-- Keeps the test version out of search engines. Delete this line at launch. -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jost:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light;--sky:#1f5fbf;--deep:#123a7a;--pale:#d9e9fb;--brick:#e08a63;--roof:#33211c;--ink:#1c2230;--soft:#4a5366;--sun:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jost,"Century Gothic",Futura,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:22px}
+p{margin:0;max-width:62ch}
+a{color:var(--sky)}
+img,svg,iframe{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,84px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#0c2a5a}
+.btn.light{background:#fff;color:var(--deep)}
+.btn.light:hover{background:var(--pale)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{overflow:clip;background:linear-gradient(#1f5fbf,#5f9fe6);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 40px}
+nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
+nav a{color:#fff;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.lead{align-self:center;padding-block:24px 56px;display:grid;gap:20px}
+h1{font-size:clamp(36px,5vw,58px)}
+.lead p{font-size:20px}
+.when{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;font-size:clamp(24px,2.6vw,30px);line-height:1.2}
+.pic{align-self:end}
+.pic svg{width:100%;height:auto;overflow:visible}
+
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px clamp(32px,5vw,72px);align-items:start}
+.stack{display:grid;gap:20px}
+.post{padding-block:20px;border-top:2px solid var(--pale);display:grid;gap:10px}
+.post p{white-space:pre-line;overflow-wrap:anywhere}
+.post time{color:var(--soft);font-size:15px}
+.post img{border-radius:6px;width:100%;max-height:420px;object-fit:cover;background:var(--pale)}
+.card{border:2px solid var(--pale);border-radius:6px;padding:12px 16px;text-decoration:none;font-weight:700}
+.video{aspect-ratio:16/9;background:var(--deep);border-radius:8px;overflow:hidden;position:relative}
+.video iframe,.video img{width:100%;height:100%;border:0;object-fit:cover}
+.video a{display:block;height:100%}
+.video span{position:absolute;inset:auto 12px 12px 12px;width:fit-content;max-width:calc(100% - 24px);background:var(--deep);color:#fff;font-weight:700;padding:10px 16px;border-radius:6px}
+
+.visit{background:var(--brick)}
+.visit a:not(.btn){color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.facts>div{display:grid;gap:8px;align-content:start}
+.big{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;font-size:24px;line-height:1.3;max-width:none;overflow-wrap:anywhere}
+footer{background:var(--roof);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:28px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+
+/* The notice across the top of the test version */
+.bar{background:var(--sun);color:var(--ink);font-size:15px;padding:10px max(5vw,16px);text-align:center}
+
+@media(max-width:760px){
+ .hero .wrap,.cols,.facts{grid-template-columns:minmax(0,1fr)}
+ .lead{padding-block:12px 28px}
+ .pic{margin-inline:calc(-1*max(5vw,16px))}
+ nav{gap:0 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- Delete this notice at launch. -->
+<div class="bar">This is a test version of our new website. Service times and contact details have not been confirmed yet.</div>
+
+<header class="hero">
+ <div class="wrap">
+  <nav aria-label="Main"><a href="#news">News</a><a href="#watch">Watch</a><a href="#visit">Visit</a><a href="#about">About</a></nav>
+  <div class="lead">
+   <h1>Teays Valley Presbyterian Church</h1>
+   <p class="when">Sunday worship, 10:00 am</p>
+   <p>Together, learning to live God's love. Everyone is welcome.</p>
+   <div class="row"><a class="btn light" href="#visit">Plan a visit</a><a class="btn" href="#watch">Watch a service</a></div>
+  </div>
+  <div class="pic">
+   <svg viewBox="0 0 640 520" role="img" aria-label="Drawing of the church: a tall brick gable with a dark roof and one long window">
+    <defs>
+     <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2a681"/><stop offset="1" stop-color="#d97c55"/></linearGradient>
+     <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#23418a"/><stop offset=".55" stop-color="#5d83c9"/><stop offset="1" stop-color="#ffd98a"/></linearGradient>
+     <pattern id="k" width="32" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H32M0 10H32M0 0V10M16 10V20" stroke="#a9502f" stroke-width="1.2" opacity=".3" fill="none"/></pattern>
+     <clipPath id="g"><path d="M364 66 612 452H70V322Z"/></clipPath>
+    </defs>
+    <path d="M-150 520Q-30 340 190 366T400 350T640 330T900 352T1400 330V520Z" fill="#3f6f9e"/>
+    <path d="M-190 520Q0 370 260 410T640 384T1000 400T1400 380V520Z" fill="#4c7f5a"/>
+    <path d="M364 66 612 452H70V322Z" fill="url(#b)"/>
+    <path d="M364 66 612 452H70V322Z" fill="url(#k)"/>
+    <g clip-path="url(#g)">
+     <path d="M364 66 612 452V500L352 100 70 372V300Z" fill="#7d3a22" opacity=".35"/>
+     <rect x="338" y="60" width="44" height="400" fill="#33211c"/>
+     <rect x="345" y="110" width="30" height="342" fill="url(#w)"/>
+     <path d="M345 170H375M345 230H375M345 290H375M345 350H375M345 405H375" stroke="#33211c" stroke-width="4"/>
+    </g>
+    <path d="M364 30 34 348 50 366 364 74 606 452H636Z" fill="#33211c"/>
+    <path d="M364 30 34 348 38 353 364 40 630 452H636Z" fill="#6d4a3e"/>
+    <path d="M196 236V300M176 256H216" stroke="#33211c" stroke-width="7" transform="translate(34 50)"/>
+    <path d="M-260 520Q-60 440 330 450T640 444T1400 440V520Z" fill="#6fa656"/>
+    <path d="M336 451H386L452 520H262Z" fill="#e9dcc6"/>
+    <g fill="#3d7040"><ellipse cx="112" cy="452" rx="46" ry="24"/><ellipse cx="176" cy="458" rx="34" ry="17"/><ellipse cx="520" cy="454" rx="40" ry="19"/></g>
+    <g fill="#5b9150"><ellipse cx="102" cy="445" rx="28" ry="12"/><ellipse cx="510" cy="448" rx="24" ry="9"/></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<main>
+<div class="band wrap cols">
+ <section id="news" class="stack" aria-labelledby="news-h">
+  <h2 id="news-h">Church news</h2>
+  <div id="posts" aria-live="polite"></div>
+  <p id="more"></p>
+ </section>
+
+ <section id="watch" class="stack" aria-labelledby="watch-h">
+  <h2 id="watch-h">Watch a service</h2>
+  <p>We stream worship on YouTube, and you can watch past services any time.</p>
+  <div class="video" id="video"></div>
+  <div class="row"><a class="btn" id="live">Watch live on Sunday</a><a class="btn" id="past">All past services</a></div>
+ </section>
+</div>
+
+<section id="visit" class="visit band" aria-labelledby="visit-h">
+ <div class="wrap">
+  <h2 id="visit-h">Come and visit</h2>
+  <div class="facts">
+   <div><h3>When</h3><p class="big">Sundays at 10:00 am</p></div>
+   <div><h3>Where</h3><p class="big">5339 Teays Valley Road<br>Scott Depot, WV 25560</p>
+    <a class="btn" style="width:fit-content" href="https://www.google.com/maps/search/?api=1&query=5339+Teays+Valley+Road+Scott+Depot+WV+25560">Get directions</a></div>
+   <div><h3>Church office</h3><p class="big"><a href="tel:+13047576073">304-757-6073</a></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="band wrap cols" aria-labelledby="about-h">
+ <h2 id="about-h">A neighborhood church since 1955</h2>
+ <div class="stack">
+  <p>We strive to strengthen the Biblical faith of individuals and families on the move. We seek to build community through Christ-centered worship, intergenerational ministries, and compassionate outreach.</p>
+  <p>The church began in October 1955 as a chapel, after eighteen local families showed interest. The first services were held at Scott Teays Elementary School. The present sanctuary was first used in February 1965.</p>
+ </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span>Teays Valley Presbyterian Church, Scott Depot, West Virginia</span><a id="yt">YouTube channel</a></div></footer>
+
+<script>
+{
+// ---- Settings ----
+// The church's Bluesky account (teaysvalleypresby.bsky.social). This is its permanent ID,
+// so the news keeps working if the account name changes.
+const BLUESKY = 'did:plc:3zd6kjbzedjcawdsgb6qdxqt';
+const CHANNEL = 'UCNmoaj2PGsWMavTRvp6hviw'; // the church's YouTube channel
+const POSTS = 5;               // how many news posts to show
+
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+// ---- YouTube ----
+const yt = 'https://www.youtube.com/channel/' + CHANNEL;
+$('live').href = yt + '/live';
+$('past').href = yt + '/streams';
+$('yt').href = yt;
+if (location.protocol.startsWith('http')) {
+  // A channel's uploads playlist has the channel's ID with UU in place of UC. It opens on the newest video.
+  $('video').append(el('iframe', {
+    src: 'https://www.youtube-nocookie.com/embed/videoseries?list=UU' + CHANNEL.slice(2),
+    title: 'Latest service on YouTube', allowFullscreen: true, loading: 'lazy',
+    referrerPolicy: 'strict-origin-when-cross-origin', allow: 'encrypted-media; picture-in-picture; fullscreen'
+  }));
+} else {
+  // YouTube refuses to play inside a page opened from a file, so the page links out instead.
+  $('video').append(el('a', { href: 'https://www.youtube.com/watch?v=PUfSKLwWeM8' },
+    el('img', { src: 'https://i.ytimg.com/vi/PUfSKLwWeM8/hqdefault.jpg', alt: '' }),
+    el('span', { textContent: 'Christmas Eve service, December 24, 2026' })));
+}
+
+// ---- Bluesky ----
+const safe = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+// Bluesky marks links by byte position, so slice the UTF-8 bytes rather than the string.
+function richText(record) {
+  const p = el('p'), bytes = new TextEncoder().encode(record.text || ''), dec = new TextDecoder();
+  let at = 0;
+  for (const f of [...(record.facets || [])].sort((a, b) => a.index.byteStart - b.index.byteStart)) {
+    const uri = safe((f.features || []).find(x => x.uri)?.uri);
+    if (!uri || f.index.byteStart < at) continue;
+    p.append(dec.decode(bytes.slice(at, f.index.byteStart)),
+      el('a', { href: uri, textContent: dec.decode(bytes.slice(f.index.byteStart, f.index.byteEnd)) }));
+    at = f.index.byteEnd;
+  }
+  p.append(dec.decode(bytes.slice(at)));
+  return p;
+}
+
+function postView(post) {
+  const art = el('article', { className: 'post' }), media = post.embed?.media || post.embed || {};
+  const url = 'https://bsky.app/profile/' + post.author.did + '/post/' + post.uri.split('/').pop();
+  const when = new Date(post.record.createdAt);
+  if (post.record.text) art.append(richText(post.record));
+  for (const i of media.images || []) if (safe(i.thumb)) art.append(el('img', { src: i.thumb, alt: i.alt || '', loading: 'lazy' }));
+  if (safe(media.thumbnail)) art.append(el('a', { href: url }, el('img', { src: media.thumbnail, alt: media.alt || 'Play this video on Bluesky', loading: 'lazy' })));
+  if (safe(media.external?.uri)) art.append(el('a', { className: 'card', href: media.external.uri, textContent: media.external.title || media.external.uri }));
+  art.append(el('time', { dateTime: post.record.createdAt }, el('a', { href: url,
+    textContent: isNaN(when) ? 'See this post' : when.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) })));
+  return art;
+}
+
+async function loadNews(account) {
+  const box = $('posts');
+  box.replaceChildren(el('p', { textContent: 'Loading news…' }));
+  let out;
+  try {
+    const q = new URLSearchParams({ actor: account, limit: 50, filter: 'posts_no_replies' });
+    const r = await fetch('https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?' + q);
+    if (!r.ok) throw new Error(r.status);
+    // Reposts carry a "reason". Leave them out so only the account's own posts appear.
+    const own = (await r.json()).feed.filter(x => !x.reason).slice(0, POSTS);
+    out = own.length ? own.map(x => postView(x.post)) : [el('p', { textContent: 'No news just yet. Updates from the church will appear here.' })];
+  } catch {
+    out = [el('p', { textContent: 'The news could not be loaded just now.' })];
+  }
+  box.replaceChildren(...out);
+  $('more').append(el('a', { href: 'https://bsky.app/profile/' + account, textContent: 'See all news on Bluesky' }));
+}
+
+loadNews(BLUESKY);
+}
+</script>
+</body>
+</html>
