@@ -1,0 +1,13 @@
+# Files macOS and Windows create on their own
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Personal settings and secrets
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+
+# The scratch folder has its own .gitignore, which ignores everything put in it
