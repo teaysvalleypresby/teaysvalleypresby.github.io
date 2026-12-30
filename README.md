@@ -2,7 +2,7 @@
 
 ## Quick links
 
-- **[Our website](https://teaysvalleypresby.github.io/)**
+- **[Our website](https://teaysvalleypresby.com/)**
 - **[Bluesky](https://bsky.app/profile/did:plc:3zd6kjbzedjcawdsgb6qdxqt)**: post church news here
 - **[YouTube](https://www.youtube.com/channel/UCNmoaj2PGsWMavTRvp6hviw)**: worship services
 - **[Facebook](https://www.facebook.com/profile.php?id=100008064346662)**

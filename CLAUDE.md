@@ -1,7 +1,8 @@
 # Teays Valley Presbyterian Church website
 
 A one-page site in `index.html`, served by GitHub Pages from `main` at
-https://teaysvalleypresby.github.io/. There is no build step. Anything pushed to `main` goes live
+https://teaysvalleypresby.com/ (the old https://teaysvalleypresby.github.io/ address and
+www.teaysvalleypresby.com redirect there). There is no build step. Anything pushed to `main` goes live
 in about a minute.
 
 This repo and everything committed to it is public, including this file and old versions of files.
@@ -28,9 +29,11 @@ Never commit passwords or private information about people.
 
 ## Leave alone unless Jacob says otherwise
 
-- The `noindex` line, which keeps the site out of search engines until launch.
-- The domain: no custom domain or `CNAME` file, and no changes to teaysvalleypresby.com, its DNS
-  or the church's email.
+- The domain setup. The `CNAME` file holds `teaysvalleypresby.com` and must stay exactly that;
+  deleting or changing it takes the site off the church's address.
+- The DNS for teaysvalleypresby.com (at Network Solutions), and above all the church's email: the
+  MX and other mail records point to Microsoft Outlook and must not be touched.
+- The site is open to search engines. Don't add a `noindex` line.
 
 ## Content
 
