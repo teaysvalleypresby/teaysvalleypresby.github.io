@@ -24,8 +24,6 @@ Never commit passwords or private information about people.
 - Photos used on the site go in `images/` (create it if needed). Make a web-sized copy, at most
   1600 pixels wide, with location and other metadata removed, and a short lowercase file name.
   Give each photo useful alt text.
-- Before publishing a photo with recognizable people, ask whether they have agreed to it, and for
-  children, whether a parent has.
 
 ## Leave alone unless Jacob says otherwise
 
