@@ -28,7 +28,7 @@ Never commit passwords or private information about people.
 
 ## Leave alone unless Jacob says otherwise
 
-- The test notice at the top of the page and the `noindex` line.
+- The `noindex` line, which keeps the site out of search engines until launch.
 - The domain: no custom domain or `CNAME` file, and no changes to teaysvalleypresby.com, its DNS
   or the church's email.
 

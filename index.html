@@ -23,97 +23,80 @@ a{color:var(--sky)}
 img,svg,iframe{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
-.band{padding-block:clamp(44px,6vw,84px)}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none}
-.btn:hover{background:#0c2a5a}
-.btn.light{background:#fff;color:var(--deep)}
-.btn.light:hover{background:var(--pale)}
+.band{padding-block:clamp(32px,3.6vw,48px)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:2px solid;border-radius:6px;color:var(--deep);font-weight:700;text-decoration:none}
+.btn:hover{background:var(--pale)}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 
-.hero{overflow:clip;background:linear-gradient(#1f5fbf,#5f9fe6);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 40px}
-nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
+.hero{overflow:clip;background:linear-gradient(#1d52cf,#2b6be3 65%,#6fb0fa);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+nav{grid-area:1/1/2/-1;z-index:1;align-self:start;display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
 nav a{color:#fff;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 nav a:hover{text-decoration:underline}
-.lead{align-self:center;padding-block:24px 56px;display:grid;gap:20px}
-h1{font-size:clamp(36px,5vw,58px)}
+.lead{grid-area:1/2/3/3;align-self:center;padding-block:24px 116px;display:grid;gap:14px}
+h1{font-size:clamp(36px,4vw,52px)}
 .lead p{font-size:20px}
 .when{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;font-size:clamp(24px,2.6vw,30px);line-height:1.2}
-.pic{align-self:end}
-.pic svg{width:100%;height:auto;overflow:visible}
+/* The church is a photo with its sky cut out. Strips of the same lawn carry on to each side. */
+.pic{grid-area:1/1/3/2;margin-block:32px -1px;align-self:end;position:relative;width:104%;margin-left:-6%}
+.pic img{width:100%;height:auto}
+.pic::before,.pic::after{content:"";position:absolute;bottom:-1px;width:100vw;background-repeat:repeat-x;background-size:auto 100%}
+.pic::before{right:calc(100% - 1px);height:8.13%;background-image:url(images/grass-left.webp);background-position:right}
+.pic::after{left:calc(100% - 1px);height:17.91%;background-image:url(images/grass-right.webp)}
 
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px clamp(32px,5vw,72px);align-items:start}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px clamp(32px,5vw,72px);align-items:start}
+.wide{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px}
+.wide .stack{gap:14px}
+.wide h3{margin-top:3px}
 .stack{display:grid;gap:20px}
-.post{padding-block:20px;border-top:2px solid var(--pale);display:grid;gap:10px}
-.post p{white-space:pre-line;overflow-wrap:anywhere}
+.post{padding-block:14px;border-top:2px solid var(--pale);display:grid;gap:10px 16px;align-items:start}
+.post>div{display:grid;gap:4px}
+/* Photos sit beside the words. A second, third or fourth photo is on Bluesky, one click away. */
+.has-pics{grid-template-columns:minmax(0,3fr) minmax(0,7fr)}
+.pics>:nth-child(n+2){display:none}
+.post p{white-space:pre-line;line-height:1.5;overflow-wrap:anywhere}
 .post time{color:var(--soft);font-size:15px}
-.post img{border-radius:6px;width:100%;max-height:420px;object-fit:cover;background:var(--pale)}
+.post img{border-radius:6px;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--pale)}
 .card{border:2px solid var(--pale);border-radius:6px;padding:12px 16px;text-decoration:none;font-weight:700}
 .video{aspect-ratio:16/9;background:var(--deep);border-radius:8px;overflow:hidden;position:relative}
-.video iframe,.video img{width:100%;height:100%;border:0;object-fit:cover}
-.video a{display:block;height:100%}
+.video iframe{width:100%;height:100%;border:0}
 .video span{position:absolute;inset:auto 12px 12px 12px;width:fit-content;max-width:calc(100% - 24px);background:var(--deep);color:#fff;font-weight:700;padding:10px 16px;border-radius:6px}
 
-.visit{background:var(--brick)}
-.visit a:not(.btn){color:var(--ink)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.brick{background:var(--brick)}
+.brick h2{text-align:center}
+.photo{width:100%;height:auto;border-radius:8px}
+.map{width:100%;height:100%;min-height:340px;border:0;border-radius:8px;background:var(--pale)}
+.facts{display:grid;gap:24px}
 .facts>div{display:grid;gap:8px;align-content:start}
 .big{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;font-size:24px;line-height:1.3;max-width:none;overflow-wrap:anywhere}
 footer{background:var(--roof);color:#fff}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:28px}
-footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
-
-/* The notice across the top of the test version */
-.bar{background:var(--sun);color:var(--ink);font-size:15px;padding:10px max(5vw,16px);text-align:center}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-block:20px}
+.social{display:flex;gap:8px;margin-inline:-10px}
+.social a{color:#fff;display:grid;place-items:center;width:44px;height:44px;border-radius:6px}
+.social a:hover{color:var(--sun)}
+.social svg{width:24px;height:24px;fill:currentColor}
 
 @media(max-width:760px){
- .hero .wrap,.cols,.facts{grid-template-columns:minmax(0,1fr)}
- .lead{padding-block:12px 28px}
- .pic{margin-inline:calc(-1*max(5vw,16px))}
+ .hero .wrap,.cols,.wide{grid-template-columns:minmax(0,1fr)}
+ .lead,.pic{grid-area:auto}
+ .lead{padding-block:4px 16px}
+ .pic{margin-top:0;margin-inline:calc(-1*max(5vw,16px));width:auto}
  nav{gap:0 20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<!-- Delete this notice at launch. -->
-<div class="bar">This is a test version of our new website. Service times and contact details have not been confirmed yet.</div>
-
 <header class="hero">
  <div class="wrap">
-  <nav aria-label="Main"><a href="#news">News</a><a href="#watch">Watch</a><a href="#visit">Visit</a><a href="#about">About</a></nav>
+  <nav aria-label="Main"><a href="#news">News</a><a href="#watch">Watch</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
   <div class="lead">
    <h1>Teays Valley Presbyterian Church</h1>
    <p class="when">Sunday worship, 10:00 am</p>
    <p>Together, learning to live God's love. Everyone is welcome.</p>
-   <div class="row"><a class="btn light" href="#visit">Plan a visit</a><a class="btn" href="#watch">Watch a service</a></div>
   </div>
   <div class="pic">
-   <svg viewBox="0 0 640 520" role="img" aria-label="Drawing of the church: a tall brick gable with a dark roof and one long window">
-    <defs>
-     <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2a681"/><stop offset="1" stop-color="#d97c55"/></linearGradient>
-     <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#23418a"/><stop offset=".55" stop-color="#5d83c9"/><stop offset="1" stop-color="#ffd98a"/></linearGradient>
-     <pattern id="k" width="32" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H32M0 10H32M0 0V10M16 10V20" stroke="#a9502f" stroke-width="1.2" opacity=".3" fill="none"/></pattern>
-     <clipPath id="g"><path d="M364 66 612 452H70V322Z"/></clipPath>
-    </defs>
-    <path d="M-150 520Q-30 340 190 366T400 350T640 330T900 352T1400 330V520Z" fill="#3f6f9e"/>
-    <path d="M-190 520Q0 370 260 410T640 384T1000 400T1400 380V520Z" fill="#4c7f5a"/>
-    <path d="M364 66 612 452H70V322Z" fill="url(#b)"/>
-    <path d="M364 66 612 452H70V322Z" fill="url(#k)"/>
-    <g clip-path="url(#g)">
-     <path d="M364 66 612 452V500L352 100 70 372V300Z" fill="#7d3a22" opacity=".35"/>
-     <rect x="338" y="60" width="44" height="400" fill="#33211c"/>
-     <rect x="345" y="110" width="30" height="342" fill="url(#w)"/>
-     <path d="M345 170H375M345 230H375M345 290H375M345 350H375M345 405H375" stroke="#33211c" stroke-width="4"/>
-    </g>
-    <path d="M364 30 34 348 50 366 364 74 606 452H636Z" fill="#33211c"/>
-    <path d="M364 30 34 348 38 353 364 40 630 452H636Z" fill="#6d4a3e"/>
-    <path d="M196 236V300M176 256H216" stroke="#33211c" stroke-width="7" transform="translate(34 50)"/>
-    <path d="M-260 520Q-60 440 330 450T640 444T1400 440V520Z" fill="#6fa656"/>
-    <path d="M336 451H386L452 520H262Z" fill="#e9dcc6"/>
-    <g fill="#3d7040"><ellipse cx="112" cy="452" rx="46" ry="24"/><ellipse cx="176" cy="458" rx="34" ry="17"/><ellipse cx="520" cy="454" rx="40" ry="19"/></g>
-    <g fill="#5b9150"><ellipse cx="102" cy="445" rx="28" ry="12"/><ellipse cx="510" cy="448" rx="24" ry="9"/></g>
-   </svg>
+   <img src="images/church-front.webp" width="1600" height="1169" alt="The front of the church: a tall brick gable with a sweeping roof and one long stained glass window">
   </div>
  </div>
 </header>
@@ -130,36 +113,49 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   <h2 id="watch-h">Watch a service</h2>
   <p>We stream worship on YouTube, and you can watch past services any time.</p>
   <div class="video" id="video"></div>
-  <div class="row"><a class="btn" id="live">Watch live on Sunday</a><a class="btn" id="past">All past services</a></div>
+  <p><a id="past">See all services on YouTube</a></p>
  </section>
 </div>
 
-<section id="visit" class="visit band" aria-labelledby="visit-h">
- <div class="wrap">
-  <h2 id="visit-h">Come and visit</h2>
-  <div class="facts">
-   <div><h3>When</h3><p class="big">Sundays at 10:00 am</p></div>
-   <div><h3>Where</h3><p class="big">5339 Teays Valley Road<br>Scott Depot, WV 25560</p>
-    <a class="btn" style="width:fit-content" href="https://www.google.com/maps/search/?api=1&query=5339+Teays+Valley+Road+Scott+Depot+WV+25560">Get directions</a></div>
-   <div><h3>Church office</h3><p class="big"><a href="tel:+13047576073">304-757-6073</a></p></div>
-  </div>
- </div>
-</section>
-
-<section id="about" class="band wrap cols" aria-labelledby="about-h">
+<section id="about" class="brick band" aria-labelledby="about-h">
+<div class="wrap stack">
  <h2 id="about-h">A neighborhood church since 1955</h2>
- <div class="stack">
-  <p>We strive to strengthen the Biblical faith of individuals and families on the move. We seek to build community through Christ-centered worship, intergenerational ministries, and compassionate outreach.</p>
+ <div class="cols wide">
+  <div class="stack">
+   <p>We strive to strengthen the Biblical faith of individuals and families on the move. We seek to build community through Christ-centered worship, intergenerational ministries, and compassionate outreach.</p>
+   <img class="photo" src="images/sanctuary.webp" width="1200" height="800" loading="lazy" alt="Inside the sanctuary: wooden pews and a red aisle leading to a tall stained glass window">
+  </div>
+  <div class="stack">
   <h3>Our history</h3>
   <p>In February 1955, eighteen Teays Valley families told the Synod they would like a church in their community. That October we began as the Teays Valley Presbyterian Chapel, sponsored by the First Presbyterian Church of South Charleston. Mr. C. V. Starkey donated the land on Teays Valley Road.</p>
   <p>At first, people met once a month in one another's homes. Services moved to Scott Teays Elementary School in March 1956, and the chapel building was finished in the spring of 1957. On October 25, 1959, the chapel became Teays Valley Presbyterian Church, with 66 charter members.</p>
   <p>The church grew quickly. The present sanctuary, fellowship hall and more classrooms were first used on February 21, 1965, and the education wing was dedicated on November 3, 1974.</p>
+  </div>
  </div>
+</div>
+</section>
+
+<section id="visit" class="band wrap cols" aria-labelledby="visit-h">
+ <div class="stack">
+  <h2 id="visit-h">Come and visit</h2>
+  <div class="facts">
+   <div><p class="big">5339 Teays Valley Road<br>Scott Depot, WV 25560</p></div>
+   <div><h3>Church office</h3><p class="big"><a href="tel:+13047576073">304-757-6073</a></p></div>
+  </div>
+  <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=5339+Teays+Valley+Road+Scott+Depot+WV+25560">Get directions</a></div>
+ </div>
+ <iframe class="map" title="Map showing the church at 5339 Teays Valley Road" loading="lazy" src="https://www.google.com/maps?q=5339+Teays+Valley+Road,+Scott+Depot,+WV+25560&z=14&output=embed"></iframe>
 </section>
 
 </main>
 
-<footer><div class="wrap"><span>Teays Valley Presbyterian Church, Scott Depot, West Virginia</span><a id="yt">YouTube channel</a></div></footer>
+<footer><div class="wrap"><span>Teays Valley Presbyterian Church, Scott Depot, West Virginia</span>
+ <div class="social">
+  <a href="https://www.facebook.com/profile.php?id=100008064346662" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+  <a id="yt" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+  <a href="https://bsky.app/profile/did:plc:3zd6kjbzedjcawdsgb6qdxqt" aria-label="Bluesky" title="Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg></a>
+ </div>
+</div></footer>
 
 <script>
 {
@@ -168,14 +164,13 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
 // so the news keeps working if the account name changes.
 const BLUESKY = 'did:plc:3zd6kjbzedjcawdsgb6qdxqt';
 const CHANNEL = 'UCNmoaj2PGsWMavTRvp6hviw'; // the church's YouTube channel
-const POSTS = 5;               // how many news posts to show
+const POSTS = 3;               // how many news posts to show
 
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
 // ---- YouTube ----
 const yt = 'https://www.youtube.com/channel/' + CHANNEL;
-$('live').href = yt + '/live';
 $('past').href = yt + '/streams';
 $('yt').href = yt;
 if (location.protocol.startsWith('http')) {
@@ -186,10 +181,8 @@ if (location.protocol.startsWith('http')) {
     referrerPolicy: 'strict-origin-when-cross-origin', allow: 'encrypted-media; picture-in-picture; fullscreen'
   }));
 } else {
-  // YouTube refuses to play inside a page opened from a file, so the page links out instead.
-  $('video').append(el('a', { href: 'https://www.youtube.com/watch?v=PUfSKLwWeM8' },
-    el('img', { src: 'https://i.ytimg.com/vi/PUfSKLwWeM8/hqdefault.jpg', alt: '' }),
-    el('span', { textContent: 'Christmas Eve service, December 24, 2026' })));
+  // YouTube refuses to play inside a page opened from a file. Visitors to the real site never see this.
+  $('video').append(el('span', { textContent: 'Preview only: the latest service plays here' }));
 }
 
 // ---- Bluesky ----
@@ -211,15 +204,17 @@ function richText(record) {
 }
 
 function postView(post) {
-  const art = el('article', { className: 'post' }), media = post.embed?.media || post.embed || {};
+  const words = el('div'), pics = el('div', { className: 'pics' }), media = post.embed?.media || post.embed || {};
   const url = 'https://bsky.app/profile/' + post.author.did + '/post/' + post.uri.split('/').pop();
   const when = new Date(post.record.createdAt);
-  if (post.record.text) art.append(richText(post.record));
-  for (const i of media.images || []) if (safe(i.thumb)) art.append(el('img', { src: i.thumb, alt: i.alt || '', loading: 'lazy' }));
-  if (safe(media.thumbnail)) art.append(el('a', { href: url }, el('img', { src: media.thumbnail, alt: media.alt || 'Play this video on Bluesky', loading: 'lazy' })));
-  if (safe(media.external?.uri)) art.append(el('a', { className: 'card', href: media.external.uri, textContent: media.external.title || media.external.uri }));
-  art.append(el('time', { dateTime: post.record.createdAt }, el('a', { href: url,
+  if (post.record.text) words.append(richText(post.record));
+  for (const i of media.images || []) if (safe(i.thumb)) pics.append(el('a', { href: url }, el('img', { src: i.thumb, alt: i.alt || 'See this photo on Bluesky', loading: 'lazy' })));
+  if (safe(media.thumbnail)) pics.append(el('a', { href: url }, el('img', { src: media.thumbnail, alt: media.alt || 'Play this video on Bluesky', loading: 'lazy' })));
+  if (safe(media.external?.uri)) words.append(el('a', { className: 'card', href: media.external.uri, textContent: media.external.title || media.external.uri }));
+  words.append(el('time', { dateTime: post.record.createdAt }, el('a', { href: url,
     textContent: isNaN(when) ? 'See this post' : when.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) })));
+  const art = el('article', { className: 'post' }, words);
+  if (pics.children.length) { art.classList.add('has-pics'); art.prepend(pics); }
   return art;
 }
 
